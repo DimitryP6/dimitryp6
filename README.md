@@ -1,19 +1,13 @@
-## Hi there 👋
+## About Me 👋
+### Present
+I am a Junior at Northeastern University's Boston campus, pursuing a combined major in Mathematics and Data Science (with a minor in Physics). For my bachelors degree, I decided to train myself in fundamental knowledge describing the field of Applied Mathematics: 
 
-Quick note on LinkedIn: I do not have a LinkedIn account associated with my name. Long story short, I had to verify my account, and after sending my government-issued ID to LinkedIn Security, my account got deleted after roughly a year of waiting. However, I promise to be the person I am, and so the purpose of this page is complementary to my resume; together, they should contain all the information my LinkedIn would have.
 
-<!--
-**DimitryP6/dimitryp6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 
+
+
+
+
+P.S. on LinkedIn: I do not have a LinkedIn account associated with my name. Long story short, I had to verify my account, and after sending my government-issued ID to LinkedIn Security, my account got deleted after roughly a year of waiting. However, I promise to be the person I am, and so the purpose of this page is complementary to my resume; together, they should contain all the information my LinkedIn would have.
