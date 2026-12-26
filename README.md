@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Quick note on LinkedIn: I do not have a LinkedIn account associated with my name. Long story short, I had to verify my account, and after sending my government-issued ID to LinkedIn Security, my account got deleted after roughly a year of waiting. However, I promise to be the person I am, and so the purpose of this page is complementary to my resume; together, they should contain all the information my LinkedIn would have.
+
 <!--
 **DimitryP6/dimitryp6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +16,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
