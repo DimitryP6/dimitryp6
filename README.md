@@ -1,8 +1,9 @@
 ## About Me 👋
+
 ### Present
 
-        I am a Junior at Northeastern University's Boston campus, pursuing a combined major in Mathematics and Data Science (with a minor in Physics). For my bachelor's degree, I decided to train myself in fundamental knowledge covering computer science topics from algorithms to object-oriented design, mathematical topics from group theory to statistics, and also some lower-level classes in computer systems and architecture. 
-        I am actively trying to narrow my interests down for graduate school. As part of this plan, I am getting involved in research. Currently, I am working under Professor Cooperman in Northeastern's transparent checkpointing lab, where my work so far has focused on helping develop an application that transparently checkpoints user applications that use [CUDA-Aware MPI](https://developer.nvidia.com/blog/introduction-cuda-aware-mpi/).
+	I am a Junior at Northeastern University's Boston campus, pursuing a combined major in Mathematics and Data Science (with a minor in Physics). For my bachelor's degree, I decided to train myself in fundamental knowledge covering computer science topics from algorithms to object-oriented design, mathematical topics from group theory to statistics, and also some lower-level classes in computer systems and architecture. 
+	I am actively trying to narrow my interests down for graduate school. As part of this plan, I am getting involved in research. Currently, I am working under Professor Cooperman in Northeastern's transparent checkpointing lab, where my work so far has focused on helping develop an application that transparently checkpoints user applications that use [CUDA-Aware MPI](https://developer.nvidia.com/blog/introduction-cuda-aware-mpi/).
 ### Past/Hobbies
 
         In the past, I competed for 3 years in [public forum](https://www.speechanddebate.org/competition-events/debate/public-forum-debate/) debate in Newton South High School. I also played 10 years of tennis and piano. While I was very competitive in both tennis and piano towards the start of high school, both of these interests eventually mellowed out. I still enjoyed playing on the school tennis team, and even now occasionaly. I still also play the classical piano, and recently picked up the baritone ukulele. I love Bach and baroque music in general.
