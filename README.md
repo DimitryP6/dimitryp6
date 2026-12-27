@@ -23,4 +23,5 @@
 The second reason not all of my work is posted on this page (the first being my A.I.-generated work) is that some projects were requested to be kept private by the instructors. These include projects for my object-oriented design course and quantitative finance course, though I would be happy to talk about both.
 
 
-P.S. on LinkedIn: I do not have a LinkedIn account associated with my name. Long story short, I had to verify my account, and after I sent my government-issued ID to LinkedIn Security, my account got deleted after roughly a year of waiting. However, I promise to be the person I am, and so the purpose of this page is complementary to my resume; together, they should contain all the information my LinkedIn would have. D.S.
+## P.S. Concerning LinkedIn
+I do not have a LinkedIn account associated with my name. Long story short, I had to verify my account, and after I sent my government-issued ID to LinkedIn Security, my account got deleted after roughly a year of waiting. However, I promise to be the person I am, and so the purpose of this page is complementary to my resume; together, they should contain all the information my LinkedIn would have. D.S.
