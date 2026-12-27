@@ -13,7 +13,7 @@
 ### Future
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the future, my nearest plans consist of getting more involved in research, particularly in the fields of applied mathematics, operations research, and machine learning. I am also trying to find time to take and study up on more courses in mathematics, particularly statistics, mathematics in physics, and also information theory. I am beginning to prepare myself for graduate school.
-### About This Page
+## About This Page
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As I continue with my degree, it has become more evident to me how interesting a time it is for me to become an adult, and I don't mean that in a satirical way. Back in the days of my freshman year, A.I. was not being actively used. During those days, a lot of the work involved learning about design recipes in the field of computer science, writing thoughtful documentation, and debugging step-by-step through functions. I continued under this impression of the process of coding until my second year, when, after attending a hackathon, I realized the power of terminal-based coding agents like Claude. I felt like a dinosaur. Nowadays, it seems that thoughtful code, which I personally define as writing code without the assistance of coding agents, has become something akin to pottery. What I mean by that is that a potter can enjoy making fine pieces of pottery, but in reality, a lot of the pottery that is used on a daily basis is machine-made, and of good quality as well. 
 
