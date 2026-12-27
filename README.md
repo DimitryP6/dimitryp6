@@ -3,6 +3,7 @@
 ### Present
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am a Junior at Northeastern University's Boston campus, pursuing a combined major in Mathematics and Data Science (with a minor in Physics). For my bachelor's degree, I decided to train myself in fundamental knowledge covering computer science topics from algorithms to object-oriented design, mathematical topics from group theory to statistics, and also some lower-level classes in computer systems and architecture. 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I am actively trying to narrow my interests down for graduate school. As part of this plan, I am getting involved in research. Currently, I am working under Professor Cooperman in Northeastern's transparent checkpointing lab, where my work so far has focused on helping develop an application that transparently checkpoints user applications that use [CUDA-Aware MPI](https://developer.nvidia.com/blog/introduction-cuda-aware-mpi/).
 ### Past/Hobbies
 
